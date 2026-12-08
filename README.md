@@ -1,19 +1,34 @@
+<div align="center">
+
+<a href="https://axisoption.com/">
+  <img src="https://axisoption.com/assets/images/logo.png" width="88" alt="AxisOption official logo" />
+</a>
+
 # AxisOption — Official GitHub Organization
 
-Welcome to the official GitHub organization for **AxisOption**, a multi-asset options trading platform.
+**Professional options trading with live market pricing and TradingView charts.**
 
-Explore live market pricing, TradingView charting, Binary & Round trading, demo trading and trading programs through our official website.
+[Website](https://axisoption.com/) · [Trading Platform](https://trade.axisoption.com/) · [Client Reviews](https://axisoption.com/reviews.html) · [Support](https://axisoption.com/contact.html)
 
-- **Website:** https://axisoption.com/
-- **Trading platform:** https://trade.axisoption.com/
-- **Products:** https://axisoption.com/products.html
+</div>
+
+---
+
+### About this repository
+
+This public repository maintains the official GitHub organization introduction for **AxisOption**.
+
+The organization-facing profile appears on [github.com/axisoption](https://github.com/axisoption) and is maintained in [profile/README.md](profile/README.md).
+
+### Official links
+
+- **Products & demo:** https://axisoption.com/products.html
 - **Client reviews & feedback:** https://axisoption.com/reviews.html
-- **Partnership opportunities:** https://axisoption.com/partners.html
-- **Support:** https://axisoption.com/contact.html
-- **Terms & risk disclosure:** https://axisoption.com/terms.html
+- **Partner program:** https://axisoption.com/partners.html
+- **Technology:** https://axisoption.com/technology.html
+- **Contact:** https://axisoption.com/contact.html
+- **Legal center:** https://axisoption.com/terms.html
 
-Our full public organization profile is maintained in [profile/README.md](profile/README.md).
-
-> **Risk warning:** Financial markets involve a substantial risk of loss. Review the [Terms & Risk Disclosure](https://axisoption.com/terms.html) before using any live trading service.
+> **Risk warning:** Financial markets carry a significant risk of loss. Read the [Terms and Risk Disclosure](https://axisoption.com/terms.html) before trading.
 
 © 2026 AxisOption.
