@@ -10,7 +10,7 @@
 
 A professional multi-asset options trading platform with TradingView charts, transparent trading conditions, demo trading and structured trading programs.
 
-[**Official Website**](https://axisoption.com/) &nbsp;·&nbsp; [**Trading Platform**](https://trade.axisoption.com/) &nbsp;·&nbsp; [**Client Reviews**](https://axisoption.com/reviews.html) &nbsp;·&nbsp; [**Support**](https://axisoption.com/contact.html)
+[**Official Website**](https://axisoption.com/) &nbsp;·&nbsp; [**Trading Platform**](https://trade.axisoption.com/) &nbsp;·&nbsp; [**Partner Program**](https://axisoption.com/partners.html) &nbsp;·&nbsp; [**Client Reviews**](https://axisoption.com/reviews.html) &nbsp;·&nbsp; [**Support**](https://axisoption.com/contact.html)
 
 </div>
 
