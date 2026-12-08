@@ -69,9 +69,41 @@ For current ratings and review counts, refer directly to the website. Reviews re
 | **Support** | [Contact AxisOption](https://axisoption.com/contact.html) |
 | **Legal & risk** | [Terms, risk disclosure & privacy](https://axisoption.com/terms.html) |
 
-## Partnerships & Support
+## Partnership & Ambassador Programs
 
-Partnership proposals are reviewed through [AxisOption's official partner program](https://axisoption.com/partners.html). For account, platform, or payment assistance, use the [official support page](https://axisoption.com/contact.html) or email **admin@axisoption.com**.
+AxisOption works with selected partners who can introduce qualified trading audiences through responsible, transparent and compliant channels. **All applications are reviewed manually**; submitting an application does not guarantee approval.
+
+### Who can apply?
+
+- **Introducing Brokers (IBs) & networks** — established trader relationships, referral communities and regional coverage.
+- **Trading communities** — educational forex and options communities, including moderated Telegram and Discord groups.
+- **Finance publishers & content creators** — websites, newsletters, reviewers, YouTube channels and responsible social-media creators.
+- **Trading educators** — educators or mentors who introduce the platform without promising investment outcomes.
+- **Performance & regional partners** — compliant acquisition channels and eligible regional partnerships.
+
+### How the Introducing Partner program works
+
+1. **Apply:** Submit your audience details, main regions (GEOs), promotional channels, estimated reach, experience and cooperation proposal through the [official partner application](https://axisoption.com/partners.html#partner-application).
+2. **Manual review:** The AxisOption team assesses audience fit, traffic quality, geographic eligibility and compliance standards.
+3. **Approval & activation:** Approved applicants receive onboarding instructions. A private **Partner Dashboard** and dedicated referral-tracking link are activated after approval.
+4. **Referral reporting:** The dashboard tracks referred users, deposit and activity status, pending and available commissions, payout history and relevant quality checks.
+5. **Commission qualification:** A valid referred-user deposit first creates a **pending** commission. It becomes **available** only after the required verified trading activity, traffic-quality review, anti-fraud checks and platform rules are satisfied.
+
+**Commission terms:** Selected partners may qualify for **up to 20% on eligible qualified deposits**. Commission rates are customized and subject to approval; the figure is **not a guaranteed rate for every applicant**. The referred trader's profit or loss does not determine the commission. See the [official partner terms and current qualification process](https://axisoption.com/partners.html).
+
+### Ambassador program — a separate track
+
+AxisOption also offers **manual ambassador verification** for selected community representatives. Approved ambassadors may appear in the official public directory. Ambassador recognition and brand representation are **separate from the IB/Introducing Partner commission program**; ambassador status alone does not grant affiliate commission privileges.
+
+[**Explore the Partner Program**](https://axisoption.com/partners.html) · [**Apply for Partner or Ambassador Review**](https://axisoption.com/partners.html#partner-application) · [**View the Onboarding Process**](https://axisoption.com/partners.html#how-it-works)
+
+### Partnership standards
+
+Partners must disclose commercial relationships where required and comply with the applicable laws and platform policies. Prohibited activity includes guaranteed-profit or risk-free claims, misleading performance statements, fake testimonials, spam or bot traffic, self-referrals, duplicate accounts and promotion in restricted jurisdictions. All financial promotions must communicate trading risks accurately.
+
+### Client support
+
+For account, platform, payment or other service questions, use the [official support page](https://axisoption.com/contact.html) or email **admin@axisoption.com**. Partner applications should use the dedicated [partner application](https://axisoption.com/partners.html#partner-application).
 
 ## Responsible Trading
 
